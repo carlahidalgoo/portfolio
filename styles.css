@@ -557,6 +557,13 @@ p { margin: 0 0 0.6rem; }
   padding: 6px;
 }
 
+.exp-logo-text {
+  color: var(--accent);
+  font-family: 'Sora', sans-serif;
+  font-size: 1.65rem;
+  font-weight: 800;
+}
+
 .exp-content { flex: 1; min-width: 0; }
 
 .exp-header {
